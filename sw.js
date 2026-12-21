@@ -1,6 +1,6 @@
 // Cache-first supaya aplikasi tetap terbuka tanpa sinyal.
 // Naikkan angka VERSI setiap kali isi acara diubah.
-const VERSI = 'natal26-v9';
+const VERSI = 'natal26-v10';
 const FILES = ['./', 'index.html', 'logo.png', 'penguin.png', 'gifts.png', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSI).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
