@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="bat">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f5a3f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Tertib Natal">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Tertib Acara Natal Ina HKBP Hutaraja 2026</title>
+<meta name="claude:search" content="Aplikasi tertib acara (order of service) Perayaan Natal Ina HKBP Hutaraja, 22 Desember 2026. Berisi urutan acara, liturgi, Buku Ende dan doa, dengan penanda acara berjalan, pencarian, ukuran huruf dan mode gelap. Tampilan hijau natal, krem dan emas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf5e9;--card:#fffdf6;--ink:#2a2a22;--mute:#6c6a5c;--green:#1f5a3f;--green2:#2f7a57;--red:#b3262d;--gold:#b88a2a;--line:#e6dcc0;--tint:#eef3e8;--fs:1;color-scheme:light}
+:root[data-t=dark]{--bg:#12201a;--card:#192a22;--ink:#f1ecd9;--mute:#a9b3a4;--green:#7fcf9f;--green2:#5fb583;--red:#ff8f93;--gold:#e0b659;--line:#2c4338;--tint:#1d3328;color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overscroll-behavior-y:none;padding-top:env(safe-area-inset-top);margin:0;background:var(--bg);color:var(--ink);font:calc(16px*var(--fs))/1.6 Poppins,system-ui,sans-serif;padding-bottom:96px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.cover{background:linear-gradient(160deg,#173f2d,#1f5a3f 60%,#2b6b4c);color:#fbf4df;text-align:center;padding:36px 20px 44px;position:relative;overflow:hidden}
+.cover::after{content:"";position:absolute;inset:10px;border:1.5px dashed rgba(224,182,89,.55);border-radius:14px;pointer-events:none}
+.deco{pointer-events:none;user-select:none}
+.cover{padding-bottom:110px}
+.cover .cg{position:absolute;left:22px;bottom:20px;width:96px;height:auto;z-index:1;filter:drop-shadow(0 3px 4px rgba(0,0,0,.25))}
+.cover .cp{position:absolute;right:26px;bottom:20px;width:72px;height:auto;z-index:1;transform:scaleX(-1) rotate(4deg);filter:drop-shadow(0 3px 4px rgba(0,0,0,.25))}
+@media (max-width:520px){.cover{padding-bottom:90px}.cover .cg{width:70px;left:16px;bottom:16px}.cover .cp{width:54px;right:18px;bottom:16px}}
+.snow{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.snow i{position:absolute;top:-12px;color:#fff;opacity:.7;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--dx),420px,0)}}
+.mus{flex:none;align-self:center;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:1.2rem;line-height:1;background:#f6e8c4;color:#7a5a10;font-family:system-ui,"Segoe UI Symbol","Noto Sans Symbols 2",sans-serif}
+.mus.grp{background:var(--green);color:#fff}
+:root[data-t=dark] .mus{background:#3a3114;color:#e0b659}
+:root[data-t=dark] .mus.grp{background:var(--green2);color:#0e1a14}
+.it.now .mus{background:var(--red);color:#fff}
+.ihd{width:44px;height:auto;flex:none;align-self:center}
+.cover .logo{display:block;margin:0 auto;width:104px;height:104px;background:#fff;border-radius:50%;padding:10px;box-shadow:0 0 0 3px #e0b659,0 6px 18px rgba(0,0,0,.3)}
+.cover .org{letter-spacing:.14em;font-size:.78rem;text-transform:uppercase;opacity:.85;margin-top:6px}
+.cover h1{font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.15;margin:8px 0 4px}
+.cover .date{display:inline-block;margin-top:14px;padding:6px 16px;border-radius:99px;background:#e0b659;color:#2a2410;font-weight:600;font-size:.9rem}
+.theme{max-width:680px;margin:22px auto 0;text-align:left;background:rgba(255,255,255,.08);border-radius:12px;padding:14px 18px}
+.theme b{display:block;color:#e0b659;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;margin-top:8px}
+.theme b:first-child{margin-top:0}
+.theme p{margin:2px 0 0;font-family:Fraunces,serif;font-size:1.05rem}
+</style>
+<header class="cover">
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <img class="deco cg" src="gifts.png" alt="" width="96" height="88">
+  <img class="deco cp" src="penguin.png" alt="" width="72" height="66">
+  <img class="logo" src="logo.png" alt="Logo HKBP" width="104" height="104">
+  <div class="org">HKBP Hutaraja · Resort Hutaraja</div>
+  <h1>Perayaan Natal Ina</h1>
+  <span class="date">Selasa, 22 Desember 2026</span>
+  <div class="theme">
+    <b>Thema</b><p>Ai Barita Halalas Niroha Godang Do Huboan Tu Hamuna, Parsaulian Ni Sandok Bangso i. <i>(Lukas 2:10b)</i></p>
+    <b>Sub-Thema</b><p>Sian Roha Ni Ina Na Sonang Jala Dame, Tubuma Hadameon Dohot Las Ni Roha Sian Kristus.</p>
+  </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 14px}
+.bar .row{max-width:760px;margin:auto;display:flex;gap:8px;align-items:center}
+.bar input[type=search]{flex:1;min-width:0;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:.9rem}
+.ib{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:7px 12px;font:600 .85rem Poppins,sans-serif;cursor:pointer;min-width:40px}
+.ib:hover{border-color:var(--green2)}
+.tabs{max-width:760px;margin:8px auto 0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.tabs a{flex:none;text-decoration:none;color:var(--green);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:.8rem;font-weight:500;background:var(--card)}
+.tabs a.on{background:var(--green);color:#fff;border-color:var(--green)}
+:root[data-t=dark] .tabs a.on{color:#0e1a14}
+</style>
+<nav class="bar">
+  <div class="row">
+    <input type="search" id="q" placeholder="Cari acara, ende, ayat…" aria-label="Cari">
+    <button class="ib" id="fm" aria-label="Kecilkan huruf">A−</button>
+    <button class="ib" id="fp" aria-label="Besarkan huruf">A+</button>
+    <button class="ib" id="th" aria-label="Ganti tema">◐</button>
+  </div>
+  <div class="tabs" id="tabs"></div>
+</nav>
+
+<style>
+main{max-width:760px;margin:0 auto;padding:8px 14px}
+.sec{margin-top:26px;scroll-margin-top:100px}
+.sec>h2{color:var(--green);font-size:1.45rem;display:flex;align-items:center;gap:10px}
+.sec>h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.sec>h2 .pg3{width:52px;height:auto;margin:-14px 0 -6px;transform:scaleX(-1)}
+.sec>h2 .gf{transform:none;width:44px;margin:-10px 0 -4px}
+.fgift{display:block;width:132px;height:auto;margin:0 auto 6px}
+.sec>h2 .r{font-size:.95rem;color:var(--gold);font-family:Poppins}
+.it{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:12px 0;overflow:hidden;scroll-margin-top:110px;transition:box-shadow .2s,border-color .2s}
+.it.now{border-color:var(--red);box-shadow:0 0 0 2px color-mix(in srgb,var(--red) 35%,transparent)}
+.it.done{opacity:.62}
+.hd{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;cursor:pointer}
+.no{flex:none;width:34px;height:34px;border-radius:50%;background:var(--tint);color:var(--green);display:grid;place-items:center;font-weight:600;font-size:.85rem}
+.it.now .no{background:var(--red);color:#fff}
+.ti{flex:1;min-width:0}
+.ti h3{font-size:1.05rem;line-height:1.3}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag{font-size:.68rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:1px 8px;border-radius:99px;background:var(--tint);color:var(--green)}
+.tag.ende{background:#f6e8c4;color:#7a5a10}
+:root[data-t=dark] .tag.ende{background:#3a3114;color:#e0b659}
+.tag.lit{background:#f9dcdd;color:#8a1b21}
+:root[data-t=dark] .tag.lit{background:#40191c;color:#ff9a9e}
+.tag.pl{background:#fff1c9;color:#8a5a00;border:1px dashed var(--gold)}
+:root[data-t=dark] .tag.pl{background:#2b2512;color:#f0c867}
+.ch{flex:none;color:var(--mute);transition:transform .2s;margin-top:6px}
+.it.open .ch{transform:rotate(180deg)}
+.bd{display:none;padding:2px 16px 16px 60px;border-top:1px dashed var(--line)}
+.it.open .bd{display:block}
+.bd p{margin:10px 0}
+.pro{font-style:italic;color:var(--mute);border-left:3px solid var(--gold);padding-left:12px;display:grid;grid-template-columns:4.4em 1fr;column-gap:.6em}
+.pro b{font-style:normal;font-weight:600;color:var(--gold)}
+.pro .tx{min-width:0}
+.lyr{font-family:Fraunces,Georgia,serif;font-style:italic;margin:12px 0;line-height:1.65}
+.lyr div{display:block}
+.dlg p{margin:8px 0;display:grid;grid-template-columns:1.6em 1fr;column-gap:.5em}
+.dlg .who{font-weight:600;color:var(--red);font-style:normal}
+.dlg .tx{min-width:0}
+.mk{display:flex;align-items:center;gap:10px;margin:14px 0;color:var(--red);font-weight:600;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+.mk::before,.mk::after{content:"";flex:1;border-top:1.5px dashed var(--red);opacity:.5}
+.nats{margin:12px 0;padding:12px 16px;border-left:4px solid var(--gold);background:var(--tint);border-radius:0 10px 10px 0}
+.nats .rf{display:block;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.nats q{font-family:Fraunces,Georgia,serif;font-size:1.12em;font-style:italic;quotes:"“" "”"}
+.vs{display:grid;grid-auto-flow:column;gap:2px 22px;margin:12px 0}
+.vs div{display:flex;gap:10px;padding:5px 0;border-bottom:1px dotted var(--line);font-size:.92rem}
+.vs b{flex:none;width:22px;color:var(--gold);text-align:right}
+.lst{margin:8px 0;padding-left:20px}
+.nt{font-size:.82rem;color:var(--mute);background:var(--tint);border-radius:8px;padding:6px 10px;margin:8px 0}
+.go{margin-top:8px}
+.go button{border:0;background:var(--green);color:#fff;border-radius:99px;padding:7px 16px;font:600 .82rem Poppins,sans-serif;cursor:pointer}
+:root[data-t=dark] .go button{color:#0e1a14}
+.go button.off{background:var(--line);color:var(--ink)}
+.hide{display:none!important}
+.empty{text-align:center;color:var(--mute);padding:30px 0}
+footer{max-width:760px;margin:30px auto 0;text-align:center;padding:26px 16px;color:var(--mute);font-size:.85rem}
+footer strong{display:block;font-family:Fraunces,serif;color:var(--green);font-size:1.15rem;margin-top:8px}
+@media (max-width:520px){
+  .bd{padding-left:16px;padding-right:14px}.vs{gap:2px 14px}
+  main{padding:4px 10px}
+  .hd{padding:14px 12px}
+  .no{width:38px;height:38px}
+  .ib{min-height:42px;min-width:42px}
+  .bar input[type=search]{min-height:42px;font-size:16px}
+  .tabs a{padding:8px 14px;font-size:.85rem}
+  .go button{min-height:44px;padding:10px 18px;width:100%}
+  .dock button{min-height:46px;padding:10px 18px}
+  .cover{padding:28px 14px 36px}
+  .cover::after{inset:8px}
+}
+@media (display-mode:standalone){.cover{padding-top:calc(28px + env(safe-area-inset-top))}}
+</style>
+<main id="app"></main>
+<footer>
+  <img class="deco fgift" src="gifts.png" alt="" width="132" height="120">
+  Saluhut Panitia Natal Ina HKBP Hutaraja pasahathon:
+  <strong>SELAMAT HARI NATAL TAHUN 2026</strong>
+</footer>
+
+<style>
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--green);color:#fbf4df;padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+:root[data-t=dark] .dock{background:#0c1812;border-top:1px solid var(--line)}
+.dock .in{max-width:760px;margin:auto;display:flex;align-items:center;gap:10px}
+.dock .tx{flex:1;min-width:0;cursor:pointer}
+.dock small{display:block;opacity:.75;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
+.dock .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;font-size:.92rem}
+.dock button{border:0;border-radius:99px;background:#e0b659;color:#2a2410;font:600 .85rem Poppins,sans-serif;padding:9px 14px;cursor:pointer}
+.dock button.sec2{background:rgba(255,255,255,.15);color:inherit}
+.dock button:disabled{opacity:.4}
+.pg{height:3px;background:rgba(255,255,255,.2);margin-bottom:8px;border-radius:2px;max-width:760px;margin-inline:auto}
+.pg i{display:block;height:100%;background:#e0b659;border-radius:2px;width:0}
+</style>
+<div class="dock">
+  <div class="pg"><i id="pgb"></i></div>
+  <div class="in">
+    <button class="sec2" id="pv" aria-label="Acara sebelumnya">‹</button>
+    <div class="tx" id="cur"><small>Acara berjalan</small><div class="nm" id="curn">Belum dimulai</div></div>
+    <button id="nx">Mulai ›</button>
+  </div>
+</div>
+
+<script>
+// ===== DATA =====
+const L=(...a)=>a;
+const LIT=(arr)=>arr.map((r,i)=>[i+1,r]);
+const ITEMS=[
+// --- I. PANGARADEON
+{s:0,no:'1',kind:'Acara',title:'Barisan Prosesi'},
+{s:0,no:'2',kind:'Acara',title:'Mandok Hata (Kata Sambutan)',sub:'Ketua Natal: Rosinta Pardede (Op. Delima)'},
+{s:0,no:'3',kind:'Acara',title:'Penyalaan Lilin',
+  list:['Parjamita','Paragenda','Ketua Natal','Utusan Ina Huria','Ketua Ina Kamis','Ketua Ina Ester','Ketua Ina Sion'],
+  note:'Di tingki pagalak lilin, huria mangendehon B.E. No. 616:1-2',
+  hymn:{be:'B.E. No. 616:1-2',t:'Ulina i di Borngin na Badia',st:[
+   ['Uli na i di borngin na badia, humirdophirdop do bintang di si.','Diborngin i do tubu Sipalua, di panggagatan di Betlehem i.','Portibi on dangol gok haholomon, marnida sondang ni Tuhanta i.','Uli na i marende do suruan, di borngin i, do tubu Kristus i.','Di borngin i, do tubu Kristus i.'],
+   ['Sian na dao parroha sian purba, ro do tinogihon ni bintang i.','Marsinggang be nasida lao marsomba, tu Jesus Kristus Sipalua i.','Ibana ro sian banua ginjang, laho paluahon hita jolma i.','Uli na i marende do suruan, di borngin i, do tubu Kristus i','Diborngin i, do tubu Kristus i.']]}},
+// --- II. IBADAH
+{s:1,no:'1',kind:'Ende',title:'Di Natal Na Parjolo i',be:'B.E. No. 602:1',stand:true,
+  st:[['Di Natal na parjolo i parmahan marborngin di ladang i.','Tu si do ro suruan i mandok nunga sorang Mesias i.','Noel, Noel, Noel, Noel, tubu Raja ni Israel.']]},
+{s:1,no:'2',kind:'Doa',title:'Votum – Introitus – Tangiang',note:'P = Paragenda; R = Ruas; S = Sude',
+  dlg:[['P','Marhitehite Goar ni Debata Ama dohot Goar ni AnakNa, Tuhan Jesus Kristus dohot Goar ni Tondi Parbadia, na tumompa langit dohot tano on.'],['R','Amen.'],
+  ['P','Nunga tubu di hita sada posoposo, dilehon tu hita sada Anak, pamper tu abaraNa do sogot harajaon, jala bahenonNa GoarNa: Sipartahi halongangan, Ulubalang ni Debata Ama, salelng ni lelengna, Raja ni hadameon. Haleluya!'],
+  ['R','Endehon hamu ma sada ende na imbaru di Jahowa.'],
+  ['P','Endehon ma Jahowa ale sandok tano on. Pajojor hamu ma di tongatonga ni angka sipelebegu hamuliaonNa i, di tongatonga ni saluhut bangso halongangan, angka na binahenNa i. Haleluya!'],
+  ['P','Martangiang ma hita: Ale Tuhan Debata, Amanami na di banua ginjang! Marroha Ama do Ho tu hami halak pardosa na dangol on; alani i dilehon Ho do AnakMu na sasada i, Tuhan Jesus Kristus, asa porsea hami jala dapotan hangoluan marhite sian Ibana. Na mangido ma hami nuaeng tu Ho, suru ma TondiM na badia i tu rohanami, asa Manahan hami sahat ro di ujungna di bagasan haporseaon na sintong, jala asa martua hami marhitehite AnakMu Tuhan Jesus Kristus, Tuhannami.'],
+  ['S','Amen.']]},
+{s:1,no:'3',kind:'Ende',title:'Di Betlehem do Tubu',be:'B.E. No. 53:1',
+  st:[['Di Betlehem do tubu di hita Anak i.','I do sian na burju hupillit Rajangki.','I do, i do, hupillit Rajangki.']]},
+{s:1,no:'4',kind:'Liturgi',title:'Liturgi I',pro:'Marmula do nasa na adong. Sian Debata do saluhutna na di portibi on. Tama do hita marlas ni roha jala mamuji GoarNa, ala pasupasuNa tu na tinompaNa i. Tabege ma liturgi naparjolo on.',
+  v:LIT(['Psalm 65: 10','Psalm 65: 11','Psalm 65: 12','Psalm 65: 13','Psalm 65: 14','Psalm 104: 24','Psalm 104: 25','Psalm 104: 26','Psalm 104: 27','Psalm 104: 28','Psalm 104: 29','Psalm 104: 30','Psalm 104: 31','Psalm 104: 33','Psalm 104: 34'])},
+{s:1,no:'5',kind:'Ende',title:'Nunga Tubu Kristus i',be:'B.E. No. 607:1',
+  st:[['Nunga tubu Kristus i, Haleluya; di huta Betlehem i, Haleluya.','Gabe daging Hata i, Haleluya; di mula ni Natal i, Haleluya.']]},
+{s:1,no:'6',kind:'Vocal Group',title:'Ku Perlu Engkau Tuhan',sub:'Ina Jeremia'},
+{s:1,no:'7',kind:'Liturgi',title:'Liturgi II: Dosa Naung Manghaliangi Ngolu ni Jolma',pro:'I do tutu, diramoti Debata do saluhutna natinompaNa i jala dipasupasu. Tu jolma i dilehon do huaso laho mangaradoti. Alai idama, dang diula jolma i parsuruon ni Debata, baliksa na jahat na ma diula. Tabege ma liturgi napaduahon on.',
+  v:LIT(['1 Musa 4: 8','1 Musa 11: 3','1 Musa 11: 4','2 Musa 1: 13-14','Jeremia 2: 6','Jeremia 2: 8','Jeremia 2: 11','Jeremia 1: 13','Amos 5: 10','Amos 5: 12','Jesaya 28: 7','Jesaya 29: 16','Jeremia 8: 6','Jeremia 8: 7','Jeremia 8: 2'])},
+{s:1,no:'8',kind:'Koor',title:'Koor',sub:'Ina Gabungan'},
+{s:1,no:'9',kind:'Ende',title:'Sai Ro Ma Tu Bara',be:'B.E. No. 49:1',
+  st:[['Sai ro ma tu bara di Betlehem on.','Hamu na porsea hatop ma tu son','Marnida halasan ni rohanta i,','tinongos ni Ama na di surgo i']]},
+{s:1,no:'10',kind:'Liturgi',title:'Liturgi III: Uhum ni Debata tu Jolma Pardosa',pro:'Ale jolma manisia! Molo tung pe las roham dung diula ho dosa, satongkin do las ni rohami! Ai pintor mangihut ma uhum ni Debata. Alai Parasiroha do Debata dilehon do haluaon di jolma pardosa i. Tabege ma liturgi napatoluhon on.',
+  v:LIT(['Jeremia 17: 5','Jesaya 5: 20','Jesaya 5: 21','Andung 4: 12','Andung 4: 16','Andung 5: 12','Hesekiel 21: 3','Hesekiel 22: 31','Amos 5: 11','Amos 5: 18','Amos 5: 19','Jesaya 30: 1','Jesaya 9: 18','Jesaya 9: 19','Jesaya 9: 20'])},
+{s:1,no:'11',kind:'Koor',title:'Koor',sub:'Ama'},
+{s:1,no:'12',kind:'Vocal Group',title:'Tanda-tanda Telah Nyata',sub:'Ina Exaudi'},
+{s:1,no:'13',kind:'Ende',title:'Na Tau Las ni Roha',be:'B.E. No. 61:1',
+  st:[['Na tau las ni roha, hatutubu ni',':,: Jesus Sipalua, haholonganhi :,:']]},
+{s:1,no:'14',kind:'Liturgi',title:'Liturgi IV: Bagabaga Haroro ni Sipalua',pro:'Nangpe diparo Debata uhum tu siula dosa, alai asi do rohana di jolma natinompaNa i. Alani i dibagabagahon Ibana do Haroro ni Mesias na gabe Sipalua jolma pardosa i. Tabege ma liturgi napaopathon on.',
+  v:LIT(['Psalm 24: 7','Psalm 24: 8','Psalm 24: 9','Psalm 24: 10','Jesaya 60: 1','Jesaya 60: 2','Jesaya 60: 3','Mika 5: 1','Sakaria 9: 9','Jesaya 9: 5','Jesaya 9: 6','Jeremia 33: 15','Jeremia 33: 16','Jesaya 7: 14','Jesaya 9: 1'])},
+{s:1,no:'15',kind:'Koor',title:'Koor',sub:'Rena HKBP Hutaraja'},
+{s:1,no:'16',kind:'Ende',title:'Baritahon di Dolok',be:'B.E. No. 597b:1',
+  st:[['Baritahon di dolok, di rura, di sude inganan.','Baritahon di dolok, naung tubu Kristus i.','Ro do surusuruan tu ladang Efrata,','mandapothon parmahan, tompu mansai torang.','Baritahon di dolok, di rura, di sude inganan.','Baritahon di dolok naung tubu Kristus i.']]},
+{s:1,no:'17',kind:'Liturgi',title:'Liturgi V: Barita Hatutubu ni Jesus Kristus',pro:'Dipasaut Debata do nabinagabagahonNa taringot tu haroro ni Mesias i, i ma marhite naung tubu Jesus Kristus di huta Betlehem. Tabege ma barita hatutubu ni Jesus i.',
+  v:LIT(['Titus 2: 11','Johannes 3: 16','Lukas 2: 1','Lukas 2: 2-3','Lukas 2: 4','Lukas 2: 5-6','Lukas 2: 7','Lukas 2: 8','Lukas 2: 9','Lukas 2: 10','Lukas 2: 11','Lukas 2: 12','Lukas 2: 13','Lukas 2: 14','Lukas 2: 15'])},
+{s:1,no:'18',kind:'Ende',title:'Sonang ni Bornginna i',be:'B.E. No. 54:1-2',pagalak:true,
+  note:'Pagalak lilin, jongjong ma ruas di ingananna be.',
+  st:[['Sonang ni bornginna i, uju ro Jesus i.','Sonang modom do halak sude, Holan dua na dungo do pe.','Mangingani AnakNa, Jesus Tuhanta i.'],['Denggan ni bornginna i, uju ro Jesus i.','Tu parmahan di Betlehem i dipaboa na di surgo i.','Nunga ro Sipangolu, Jesus Tuhanta i.']]},
+{s:1,no:'19',kind:'Vocal Group',title:'Marisuang',sub:'Ina Galatia'},
+{s:1,no:'20',kind:'Liturgi',title:'Liturgi VI: Soripada na Pantas Marroha',pro:'Tapauba ma rohanta, di bagasan las ni roha tapatuduhon ma dirinta gabe soripada na pantas marroha, na gabe sipujion di angka parangenta. Tabege ma liturgi napaonomhon on.',
+  v:LIT(['Poda 31: 10','Poda 31: 11','Poda 31: 12','Poda 31: 13-14','Poda 31: 15','Poda 31: 16','Poda 31: 17-18','Poda 31: 19-20','Poda 31: 21','Poda 31: 22-23','Poda 31: 24-25','Poda 31: 26-27','Poda 31: 28-29','Poda 31: 30','Poda 31: 31'])},
+{s:1,no:'21',kind:'Vocal Group',title:'Ho Do Haporusanki',sub:'Ina Efesus'},
+{s:1,no:'22',kind:'Liturgi',title:'Liturgi VII: Liturgi Situasional',
+  pro:'Di ari Natal na uli on, hita angka Ina marpungu laho mangaradoti hatutubu ni Tuhan Jesus Kristus. Hita dipodahon Bibel, songon sada pamatang na marhite sian godang angka ruas ni pamatang, songoni do nang hita na porsea tu Kristus. Ndang boi sada ruas pamatang manghatai tu ruas na asing: "Ndang ringkot ho di ahu." Alai ganup ruas adong do gunana, ganup ruas adong do pangkilalaanna, jala ganup ruas marsitogu-togu. Songon i ma hita angka Ina di bagasan Huria. Molo marsada hita, marsihaholongan, marsitangiangan, jala marsiurupan, gabe ma hita pamatang ni Kristus na mangalehon hahipason tu portibi on. Marhite angka liturgi na 20 on, sai taparsiajari ma gunana ganup ruas ni pamatang, asa gabe sada hita di bagasan holong ni Tuhan Jesus Kristus. Tabegema liturgi situasional on.'},
+{s:1,no:'23',kind:'Acara',title:'Pantomim',sub:'Oleh Panitia Natal'},
+{s:1,no:'24',kind:'Ende',title:'Padiri roha muna.',be:'B.E. No. 43:1-2',
+  st:[['Padiri roha muna hamu parroha i.','Naung ro do tua muna pasaehon dosa i,','Ro sian ginjang do, maningkir sidangolon','ni nasa hajolmaon naeng buatonNa do.']]},
+{s:1,no:'25',kind:'Jamita',title:'Jamita',sub:'Parjamita (Pengkotbah): Bvr. Elly Nurlela Br. Sihite',
+  nats:{ref:'Lukas 2:10b',t:'Ai barita halalas niroha godang do huboan tu hamuna, parsaulian ni sandok bangso i.'}},
+{s:1,no:'26',kind:'Ende',title:'Nunga Jumpang Muse Ari Pesta i',be:'B.E. No. 57:1',pelean:true,marks:{2:'Instrumen'},
+  note:'Papungu Pelean (pengumpulan persembahan).',
+  st:[['Nunga jumpang muse ari pesta i, hatutubu ni Tuhanta Jesus i.','Tuat do Ibana sian surgo i, mebat tu hita on.','Hasangapon di Debata, dame, dame ma di jolma.','Las ni roha ni Debata hajolmaon muse.'],
+      ['Beta ale dongan tu Betlehem i, itasomba ma Dakdanak na di si.','Na tinongos ni Parasiroha i, Debata Ama i.','Hasangapon di Debata, dame, dame ma di jolma.','Las ni roha ni Debata hajolmaon muse.'],
+      ['Sombanami ma di Ho na tubu on, Ho siboan dame tu portibi on.','Sai pasaorhon ma tu rohanami on, dameMi o Jesus.','Hasangapon di Debata, dame, dame ma di jolma.','Las ni roha ni Debata hajolmaon muse.']]},
+{s:1,no:'27',kind:'Doa',title:'Tangiang Panutup',sub:'Ale Amanami + Pasupasu + Amen 3x'},
+// --- III. HIBURAN
+{s:2,no:'1',kind:'Hiburan',title:'Vocal Grup Panitia Natal'},
+{s:2,no:'2',kind:'Hiburan',title:'Tarian Panitia Natal'},
+{s:2,no:'3',kind:'Hiburan',title:'Acara Hari Ibu'},
+{s:2,no:'4',kind:'Hiburan',title:'Snack'}
+];
+const SECS=[{r:'I',n:'Pangaradeon',id:'s1'},{r:'II',n:'Ibadah',id:'s2'},{r:'III',n:'Acara Hiburan',id:'s3'}];
+
+// ===== RENDER =====
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let cur=-1, doneTo=-1, fs=1, theme=null;
+const MUS={'Ende':'♪','Koor':'♫','Vocal Group':'♫'};
+const kcls=k=>k==='Ende'?'ende':k==='Liturgi'?'lit':'';
+function body(it){
+  let h='';
+  if(it.note)h+=`<div class="nt">${esc(it.note)}</div>`;
+  if(it.pro)h+=`<p class="pro"><b>Prolog:</b><span class="tx">${esc(it.pro)}</span></p>`;
+  if(it.dlg)h+=`<div class="dlg">`+it.dlg.map(d=>`<p><span class="who">${d[0]}</span><span class="tx">${esc(d[1])}</span></p>`).join('')+`</div>`;
+  if(it.nats)h+=`<div class="nats"><span class="rf">Nats · ${esc(it.nats.ref)}</span><q>${esc(it.nats.t)}</q></div>`;
+  if(it.list)h+=`<ul class="lst">`+it.list.map(x=>`<li>${esc(x)}</li>`).join('')+`</ul>`;
+  const stz=(st,mk)=>st.map((s,i)=>`<div class="lyr">${st.length>1?`<small style="font-style:normal;color:var(--gold);font-family:Poppins">${i+1}.</small>`:''}${s.map(l=>`<div>${esc(l)}</div>`).join('')}</div>`+((mk&&mk[i+1])?`<div class="mk"><span>♪ ${esc(mk[i+1])}</span></div>`:'')).join('');
+  if(it.st)h+=stz(it.st,it.marks);
+  if(it.hymn)h+=`<p><b>${esc(it.hymn.be)}</b> “${esc(it.hymn.t)}”</p>`+stz(it.hymn.st);
+  if(it.v)h+=`<div class="vs" style="grid-template-rows:repeat(${Math.ceil(it.v.length/2)},auto)">`+it.v.map(v=>`<div><b>${v[0]}</b><span>${esc(v[1])}</span></div>`).join('')+`</div>`;
+  return h;
+}
+function render(){
+  const app=$('#app');let out='';
+  SECS.forEach((S,si)=>{
+    out+=`<section class="sec" id="${S.id}" data-s="${si}"><h2><span class="r">${S.r}.</span>${S.n}${si!==1?'<img class="deco pg3" src="penguin.png" alt="">':'<img class="deco pg3 gf" src="gifts.png" alt="">'}</h2>`;
+    ITEMS.forEach((it,i)=>{ if(it.s!==si)return;
+      const tags=[`<span class="tag ${kcls(it.kind)}">${esc(it.kind)}</span>`];
+      if(it.be)tags.push(`<span class="tag ende">${esc(it.be)}</span>`);
+      if(it.stand)tags.push(`<span class="tag">Jongjong</span>`);
+      if(it.pagalak)tags.push(`<span class="tag pl">🕯 Pagalak Lilin</span>`);
+      if(it.pelean)tags.push(`<span class="tag pl">Papungu Pelean</span>`);
+      if(it.v)tags.push(`<span class="tag">${it.v.length} ayat</span>`);
+      const has=body(it);
+      out+=`<article class="it${has?'':' nob'}" id="i${i}" data-i="${i}"><div class="hd"><div class="no">${esc(it.no)}</div><div class="ti"><h3>${esc(it.title)}</h3>${it.sub?`<div style="color:var(--mute);font-size:.9rem">${esc(it.sub)}</div>`:''}<div class="tags">${tags.join('')}</div></div>${it.pelean?'<img class="deco ihd" src="gifts.png" alt="">':''}${MUS[it.kind]?`<span class="mus ${it.kind==='Ende'?'':'grp'}" aria-hidden="true">${MUS[it.kind]}</span>`:''}${has?'<span class="ch">▾</span>':''}</div>${has?`<div class="bd">${has}<div class="go"><button data-go="${i}">Tandai sedang berlangsung</button></div></div>`:''}</article>`;
+    });
+    out+='</section>';
+  });
+  out+='<div class="empty hide" id="emp">Tidak ada acara yang cocok.</div>';
+  app.innerHTML=out;
+  $('#tabs').innerHTML=SECS.map(S=>`<a href="#${S.id}" data-t="${S.id}">${S.r}. ${S.n}</a>`).join('');
+}
+function paint(){
+  document.querySelectorAll('.it').forEach(el=>{
+    const i=+el.dataset.i;
+    el.classList.toggle('now',i===cur);
+    el.classList.toggle('done',cur>=0&&i<cur);
+    const b=el.querySelector('[data-go]');
+    if(b){b.textContent=i===cur?'Sedang berlangsung ✓':'Tandai sedang berlangsung';b.classList.toggle('off',i===cur)}
+  });
+  const it=ITEMS[cur];
+  $('#curn').textContent=it?`${SECS[it.s].r}.${it.no} · ${it.title}`:'Belum dimulai';
+  $('#nx').textContent=cur<0?'Mulai ›':cur>=ITEMS.length-1?'Selesai':'Berikut ›';
+  $('#pv').disabled=cur<=0;
+  $('#pgb').style.width=(cur<0?0:(cur+1)/ITEMS.length*100)+'%';
+  save();
+}
+function setCur(i,scroll){
+  cur=Math.max(0,Math.min(ITEMS.length-1,i));paint();
+  const el=$('#i'+cur);if(el&&scroll){el.scrollIntoView({behavior:'smooth',block:'start'})}
+}
+function save(){
+  const s={cur,fs,theme};
+  try{localStorage.setItem('natal26',JSON.stringify(s))}catch(e){}
+  try{window.claude?.hot?.snapshot(()=>s)}catch(e){}
+}
+function applyFs(){document.documentElement.style.setProperty('--fs',fs)}
+function applyTheme(){
+  const t=theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+  document.documentElement.dataset.t=t;
+}
+
+// ===== EVENTS =====
+function start(init){
+  let s=init||{};
+  if(!('cur' in s)){try{s=JSON.parse(localStorage.getItem('natal26')||'{}')}catch(e){s={}}}
+  cur=typeof s.cur==='number'?s.cur:-1;fs=s.fs||1;theme=s.theme||null;
+  (()=>{const sn=$('#snow');let h='';for(let i=0;i<22;i++){const x=Math.random()*100,d=(Math.random()*40-20).toFixed(0),t=(7+Math.random()*8).toFixed(1),dl=(-Math.random()*12).toFixed(1),sz=(8+Math.random()*10).toFixed(0);h+=`<i style="left:${x}%;--dx:${d}px;animation-duration:${t}s;animation-delay:${dl}s;font-size:${sz}px">❄</i>`}sn.innerHTML=h})();
+  render();applyFs();applyTheme();paint();
+  document.addEventListener('click',e=>{
+    const g=e.target.closest('[data-go]');
+    if(g){const i=+g.dataset.go;if(i===cur){cur=-1;paint()}else setCur(i,false);return}
+    const hd=e.target.closest('.hd');
+    if(hd){hd.parentElement.classList.toggle('open')}
+  });
+  $('#nx').onclick=()=>{
+    const n=cur<0?0:Math.min(cur+1,ITEMS.length-1);
+    setCur(n,true);
+    const el=$('#i'+n);if(el&&!el.classList.contains('nob'))el.classList.add('open');
+  };
+  $('#pv').onclick=()=>setCur(cur-1,true);
+  $('#cur').onclick=()=>{if(cur>=0)$('#i'+cur).scrollIntoView({behavior:'smooth',block:'start'})};
+  $('#fp').onclick=()=>{fs=Math.min(1.5,+(fs+.1).toFixed(2));applyFs();save()};
+  $('#fm').onclick=()=>{fs=Math.max(.85,+(fs-.1).toFixed(2));applyFs();save()};
+  $('#th').onclick=()=>{theme=document.documentElement.dataset.t==='dark'?'light':'dark';applyTheme();save()};
+  $('#q').oninput=e=>{
+    const q=e.target.value.trim().toLowerCase();let any=false;
+    document.querySelectorAll('.it').forEach(el=>{
+      const it=ITEMS[+el.dataset.i];
+      const hay=(it.title+' '+(it.sub||'')+' '+(it.be||'')+' '+it.kind+' '+el.textContent).toLowerCase();
+      const m=!q||hay.includes(q);el.classList.toggle('hide',!m);if(m)any=true;
+      if(q&&m&&!el.classList.contains('nob'))el.classList.add('open');
+    });
+    document.querySelectorAll('.sec').forEach(sc=>sc.classList.toggle('hide',!sc.querySelector('.it:not(.hide)')));
+    $('#emp').classList.toggle('hide',any);
+  };
+  addEventListener('keydown',e=>{
+    if(e.target.matches('input'))return;
+    if(e.key==='ArrowRight')$('#nx').click();
+    if(e.key==='ArrowLeft'&&cur>0)$('#pv').click();
+  });
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){document.querySelectorAll('.tabs a').forEach(a=>a.classList.toggle('on',a.dataset.t===en.target.id))}}),{rootMargin:'-30% 0px -60% 0px'});
+  document.querySelectorAll('.sec').forEach(x=>io.observe(x));
+}
+if('serviceWorker' in navigator&&location.protocol==='https:'){addEventListener('load',()=>{try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}})}
+try{navigator.wakeLock?.request('screen').catch(()=>{})}catch(e){}
+window.claude?.hot?.ready?window.claude.hot.ready(d=>start(d&&'cur' in d?d:null)):start(null);
+</script>
+</body>
+</html>
