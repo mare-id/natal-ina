@@ -24,3 +24,9 @@ Semua acara ada di array `ITEMS` di dalam `index.html`. Setelah mengubah isi, na
 - `manifest.webmanifest`, `icon-192.png`, `icon-512.png` agar bisa dipasang
 - `logo.png` logo HKBP di sampul
 - `penguin.png`, `gifts.png` hiasan natal
+
+## Mode Infocus (proyektor)
+Di tampilan desktop (lebar layar 900px ke atas) ada tombol **⛶ Infocus** di bilah atas. Mode ini menampilkan satu slide per layar dengan huruf besar:
+sampul, tiap ayat nyanyian, prolog, daftar ayat liturgi, nats, dan penanda Instrumen. Teks otomatis dikecilkan agar muat di layar.
+Tombol: ← → atau Spasi pindah slide, F layar penuh, B kosongkan layar, Esc keluar. Klik sepertiga kiri layar untuk mundur, sisanya untuk maju.
+Posisi acara berjalan ikut berpindah saat slide maju.
