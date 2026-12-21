@@ -1,6 +1,6 @@
 // Network-first: kalau online selalu ambil versi terbaru, kalau offline pakai cache.
 // Naikkan angka VERSI setiap kali berkas diubah.
-const VERSI = 'natal26-v12';
+const VERSI = 'natal26-v15';
 const FILES = ['./', 'index.html', 'logo.png', 'penguin.png', 'gifts.png', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSI).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
