@@ -31,4 +31,4 @@ sampul, tiap ayat nyanyian, prolog, daftar ayat liturgi, nats, dan penanda Instr
 Tombol: ← → atau Spasi pindah slide, F layar penuh, B kosongkan layar, R ganti rasio, Esc keluar. Klik sepertiga kiri layar untuk mundur, sisanya untuk maju.
 Posisi acara berjalan ikut berpindah saat slide maju.
 
-Rasio layar bisa dipilih lewat tombol di bawah panggung (Otomatis, 16:9, 16:10, 4:3, 1:1, 21:9) atau tekan R. Pilihan tersimpan di perangkat. Rasio selain Otomatis tampil dengan bar hitam di sisi yang berlebih, jadi pilih sesuai rasio proyektor atau layar.
+Rasio layar bisa dipilih lewat tombol di bawah panggung (Otomatis, 16:9, 16:10, 4:3, 21:9) atau tekan R. Pilihan tersimpan di perangkat. Rasio selain Otomatis tampil dengan bar hitam di sisi yang berlebih, jadi pilih sesuai rasio proyektor atau layar.

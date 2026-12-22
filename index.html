@@ -236,8 +236,6 @@ footer strong{display:block;font-family:Fraunces,serif;color:var(--green);font-s
 #inf .row img{height:15cqh}
 #inf .s-end strong{display:block;font:700 1.5em Fraunces,Georgia,serif;color:#e0b659;margin-top:.3em}
 #inf .s-end p{font-size:.5em;margin:.4em 0 0;opacity:.9}
-#inf .if>span:first-child{white-space:nowrap}
-@container (max-width:900px){#inf .if>span:last-child{display:none}}
 #inf .rt{display:flex;gap:.5em;align-items:center}
 #inf .rt button{font:600 max(11px,1.5cqh) Poppins,sans-serif;color:#fbf4df;background:rgba(255,255,255,.1);border:1px solid rgba(224,182,89,.35);border-radius:99px;padding:.15em .9em;cursor:pointer}
 #inf .rt button.on{background:#e0b659;color:#2a2410;border-color:#e0b659}
@@ -394,7 +392,7 @@ function applyTheme(){
 
 // ===== INFOCUS =====
 let SL=[],sp=0,infOn=false,wasFs=false,ir='auto';
-const RATIOS=[['auto','Otomatis',0],['16:9','16:9',16/9],['16:10','16:10',1.6],['4:3','4:3',4/3],['1:1','1:1',1],['21:9','21:9',21/9]];
+const RATIOS=[['auto','Otomatis',0],['16:9','16:9',16/9],['16:10','16:10',1.6],['4:3','4:3',4/3],['21:9','21:9',21/9]];
 function layoutInf(){
   const o=RATIOS.find(r=>r[0]===ir)||RATIOS[0],W=innerWidth,H=innerHeight,s=$('#stg');
   let w=W,h=H;if(o[2]){w=Math.min(W,H*o[2]);h=w/o[2]}
